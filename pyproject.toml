@@ -1,0 +1,13 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "hopfield-numpy"
+version = "0.1.0"
+description = "Classic and modern Hopfield networks from scratch in NumPy, with measured retrieval capacity"
+requires-python = ">=3.10"
+dependencies = ["numpy==2.2.6"]
+
+[tool.setuptools]
+packages = ["hopfield"]

@@ -1,0 +1,234 @@
+{
+  "classic_capacity": {
+    "dim": 100,
+    "flip_rate": 0.15,
+    "trials": 30,
+    "sweep": [
+      {
+        "alpha": 0.02,
+        "M": 2,
+        "correct": 1.0,
+        "wrong_stored": 0.0,
+        "spurious": 0.0
+      },
+      {
+        "alpha": 0.05,
+        "M": 5,
+        "correct": 1.0,
+        "wrong_stored": 0.0,
+        "spurious": 0.0
+      },
+      {
+        "alpha": 0.08,
+        "M": 8,
+        "correct": 1.0,
+        "wrong_stored": 0.0,
+        "spurious": 0.0
+      },
+      {
+        "alpha": 0.1,
+        "M": 10,
+        "correct": 0.9,
+        "wrong_stored": 0.0,
+        "spurious": 0.1
+      },
+      {
+        "alpha": 0.12,
+        "M": 12,
+        "correct": 0.8666666666666667,
+        "wrong_stored": 0.0,
+        "spurious": 0.13333333333333333
+      },
+      {
+        "alpha": 0.14,
+        "M": 14,
+        "correct": 0.7333333333333333,
+        "wrong_stored": 0.0,
+        "spurious": 0.26666666666666666
+      },
+      {
+        "alpha": 0.16,
+        "M": 16,
+        "correct": 0.5333333333333333,
+        "wrong_stored": 0.0,
+        "spurious": 0.4666666666666667
+      },
+      {
+        "alpha": 0.2,
+        "M": 20,
+        "correct": 0.1,
+        "wrong_stored": 0.0,
+        "spurious": 0.9
+      },
+      {
+        "alpha": 0.25,
+        "M": 25,
+        "correct": 0.0,
+        "wrong_stored": 0.0,
+        "spurious": 1.0
+      },
+      {
+        "alpha": 0.3,
+        "M": 30,
+        "correct": 0.0,
+        "wrong_stored": 0.0,
+        "spurious": 1.0
+      }
+    ]
+  },
+  "modern_capacity": {
+    "dim": 100,
+    "flip_rate": 0.15,
+    "trials": 30,
+    "sweep": [
+      {
+        "M": 10,
+        "alpha": 0.1,
+        "beta": 2.0,
+        "correct": 1.0
+      },
+      {
+        "M": 10,
+        "alpha": 0.1,
+        "beta": 5.0,
+        "correct": 1.0
+      },
+      {
+        "M": 10,
+        "alpha": 0.1,
+        "beta": 10.0,
+        "correct": 1.0
+      },
+      {
+        "M": 50,
+        "alpha": 0.5,
+        "beta": 2.0,
+        "correct": 1.0
+      },
+      {
+        "M": 50,
+        "alpha": 0.5,
+        "beta": 5.0,
+        "correct": 1.0
+      },
+      {
+        "M": 50,
+        "alpha": 0.5,
+        "beta": 10.0,
+        "correct": 1.0
+      },
+      {
+        "M": 100,
+        "alpha": 1.0,
+        "beta": 2.0,
+        "correct": 1.0
+      },
+      {
+        "M": 100,
+        "alpha": 1.0,
+        "beta": 5.0,
+        "correct": 1.0
+      },
+      {
+        "M": 100,
+        "alpha": 1.0,
+        "beta": 10.0,
+        "correct": 1.0
+      },
+      {
+        "M": 500,
+        "alpha": 5.0,
+        "beta": 2.0,
+        "correct": 1.0
+      },
+      {
+        "M": 500,
+        "alpha": 5.0,
+        "beta": 5.0,
+        "correct": 1.0
+      },
+      {
+        "M": 500,
+        "alpha": 5.0,
+        "beta": 10.0,
+        "correct": 1.0
+      },
+      {
+        "M": 1000,
+        "alpha": 10.0,
+        "beta": 2.0,
+        "correct": 1.0
+      },
+      {
+        "M": 1000,
+        "alpha": 10.0,
+        "beta": 5.0,
+        "correct": 1.0
+      },
+      {
+        "M": 1000,
+        "alpha": 10.0,
+        "beta": 10.0,
+        "correct": 1.0
+      },
+      {
+        "M": 5000,
+        "alpha": 50.0,
+        "beta": 2.0,
+        "correct": 1.0
+      },
+      {
+        "M": 5000,
+        "alpha": 50.0,
+        "beta": 5.0,
+        "correct": 1.0
+      },
+      {
+        "M": 5000,
+        "alpha": 50.0,
+        "beta": 10.0,
+        "correct": 1.0
+      },
+      {
+        "M": 10000,
+        "alpha": 100.0,
+        "beta": 2.0,
+        "correct": 1.0
+      },
+      {
+        "M": 10000,
+        "alpha": 100.0,
+        "beta": 5.0,
+        "correct": 1.0
+      },
+      {
+        "M": 10000,
+        "alpha": 100.0,
+        "beta": 10.0,
+        "correct": 1.0
+      }
+    ]
+  },
+  "modern_convergence": [
+    {
+      "beta": 2.0,
+      "mean_iters": 2.0,
+      "exact_fixed_point_rate": 1.0
+    },
+    {
+      "beta": 5.0,
+      "mean_iters": 2.0,
+      "exact_fixed_point_rate": 1.0
+    },
+    {
+      "beta": 10.0,
+      "mean_iters": 2.0,
+      "exact_fixed_point_rate": 1.0
+    },
+    {
+      "beta": 50.0,
+      "mean_iters": 2.0,
+      "exact_fixed_point_rate": 1.0
+    }
+  ]
+}
